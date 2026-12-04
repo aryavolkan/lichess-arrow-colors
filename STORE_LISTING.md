@@ -63,13 +63,6 @@ Other things it does:
   its own, just as pointing at it does, and Space plays the picked line's
   first move exactly as a click on the line would. Press the same number
   again, or Escape, to let it go. They can be turned off on the options page.
-- Keeps the depth up while the engine catches up. Lichess starts every
-  position's search again from depth 1, even after you play a move from one of
-  the engine's own lines. That line was already searched, so the extension
-  shows the depth it was searched to, one less for each move into it, until
-  the new search gets there. Keep playing the engine's moves and the depth
-  goes down by one a move instead of back to zero. The carried depth is
-  underlined, and hovering it shows both depths.
 - Draws the move that was played. Where the game branches, at a mistake in a
   game with computer analysis or where you have tried another move yourself,
   lichess marks the move actually played with a faint white arrow under the
@@ -87,13 +80,12 @@ Other things it does:
 
 Everything is adjustable on the options page: the colours, the outline, the
 arrow width, the opacity, and how much of the best line is drawn and how
-strongly. The keyboard shortcuts, the kept depth, the played move, arrows
-behind the pieces and the stretched scale can each be switched off there. There
-is also a second mode that colours arrows by their rank in the engine list
-instead, with a fixed palette you can edit.
+strongly. The keyboard shortcuts, the played move, arrows behind the pieces and
+the stretched scale can each be switched off there. There is also a second mode
+that colours arrows by their rank in the engine list instead, with a fixed
+palette you can edit.
 
-Turn the extension off and lichess's own arrows and depth readout come back
-exactly as they were.
+Turn the extension off and lichess's own arrows come back exactly as they were.
 
 This is not an official lichess product. It does not give you engine help in
 games. It only changes how the analysis board shows the engine analysis that
@@ -107,8 +99,8 @@ your browser except through Chrome's own settings sync.
 
 **Host permission, https://lichess.org/** — The extension has to read what
 lichess shows on the analysis page (the engine arrows, the engine's lines and
-depth, and the move list) and restyle it. It only runs on lichess.org and does
-not touch any other site.
+the move list) and restyle it. It only runs on lichess.org and does not touch
+any other site.
 
 ## Are you using remote code?
 
